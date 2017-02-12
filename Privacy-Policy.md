@@ -61,7 +61,7 @@ Changes to our Privacy Policy
 
  
 
-This Privacy Policy may be updated from time to time for any reason. We will notify you of any changes to our Privacy Policy by posting the new Privacy Policy on http://www.pixelatedplay.com/privacy-policy/. Your continued use of the Apps and Services following the posting of changes will mean you accept those changes. 
+This Privacy Policy may be updated from time to time for any reason. We will notify you of any changes to our Privacy Policy by posting the new Privacy Policy on https://github.com/promadesign/privacypolicy/wiki/Privacy-Policy. Your continued use of the Apps and Services following the posting of changes will mean you accept those changes. 
 
  
 
